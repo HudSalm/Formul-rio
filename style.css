@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: aliceblue;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1rem 1.5rem 1rem;
+}
+
+.primary-menu {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+  align-items: center;
+}
+.primary-menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+.primary-menu button a {
+  color: white;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+img {
+  max-width: 100%;
+  max-height: 100vh;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.image {
+  display: flex;
+  height: 100%;
+  width: 100%;
+}
+
+.formulario-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  width: 60%;
+  height: 100%;
+  background-color: white;
+  border-radius: 0.2rem;
+  border: 1px solid;
+}
+
+.formulario {
+  padding: 10rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.formulario-elements {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.formulario-elements input {
+  padding: 0.8rem;
+  border-radius: 0.2rem;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: none;
+  background-color: #1740d6;
+  color: white;
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 40px;
+  color: #333;
+}
+
+p {
+  color: #333;
+  margin-bottom: 1.8rem;
+}
+
+@media (max-width: 700px) {
+  img {
+    display: none;
+  }
+}/*# sourceMappingURL=style.css.map */
